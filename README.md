@@ -2,7 +2,7 @@
 
 This repository serves as a Minimal Reproducible Example (MRE) created to document and report a critical regression found in **Next.js v16.2.6**. 
 
-* **Reproduction Repository:** [nextjs-16.2.6-bug-report](https://github.com/barisdemirr/nextjs-16.2.6-bug-report)
+[Click here to go Github Issue Page](https://github.com/barisdemirr/nextjs-16.2.6-bug-report)
 
 ## 🛠️ To Reproduce
 
